@@ -1,6 +1,6 @@
 # 云石去水印
 
-**[下载 Windows 64 位版 v1.0.1（ZIP）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.1/Yunshi-Video-Downloader-Windows-v1.0.1.zip)**　·　[所有版本](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases)
+**[下载 Windows 64 位版 v1.0.2（ZIP）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.2/Yunshi-Video-Downloader-Windows-v1.0.2.zip)**　·　[所有版本](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases)
 
 粘贴抖音、小红书、快手或哔哩哔哩的分享链接或文案，保存有权下载的视频。支持批量添加、预览和移除任务。移除记录会保留已保存的视频。
 
@@ -8,13 +8,15 @@
 
 1. 下载上方 ZIP，完整解压到一个新文件夹。
 2. 保留 `_internal` 文件夹，双击 `云石去水印.exe`。
-3. 粘贴分享文案并开始下载。视频默认保存在 `下载\拾帧`。
+3. 粘贴分享文案并开始下载。视频默认保存在 `下载\拾帧`。如果目录无法写入，程序会自动改存到 `%LOCALAPPDATA%\云石去水印\已下载`。点击任务旁的文件夹图标即可定位。
 
 适用于 Windows 10 / 11 x64。已内置 FFmpeg 和 ffprobe，无需安装 Python 或配置 PATH。若电脑缺少 WebView2，请安装 [微软 WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
-## 从 v1.0.0 升级
+## 升级到 v1.0.2
 
-如果启动时出现“本机缺少 FFmpeg 组件”，请退出旧版，完整解压新版并从新文件夹启动。原视频和 `%LOCALAPPDATA%\云石去水印` 中的任务记录会保留。
+退出旧版，完整解压新包，在新文件夹中启动。窗口标题会显示 v1.0.2。原有视频和下载记录会保留。
+
+本版修复了网络错误误报为文件保存失败的问题。如果出现平台限流、链接失效或磁盘空间不足，任务列表会显示对应原因。
 
 ## 说明
 

@@ -2,8 +2,8 @@
 
 | Windows 10 / 11 x64 | 支持平台 |
 | --- | --- |
-| [下载国内版 v1.0.4（ZIP）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.4/Yunshi-Video-Downloader-Windows-v1.0.4.zip) | 抖音、快手、小红书、B 站 |
-| [下载海外版 v1.0.1（ZIP）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.4/Yunshi-Global-Windows-v1.0.1.zip) | TikTok、YouTube、X、Instagram、Facebook |
+| [下载国内版 v1.0.6（安装包）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.6/Yunshi-Video-Downloader-Setup-x64-v1.0.6.exe) | 抖音、快手、小红书、B 站 |
+| [下载海外版 v1.0.3（安装包）](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/download/v1.0.6/Yunshi-Global-Setup-x64-v1.0.3.exe) | TikTok、YouTube、X、Instagram、Facebook |
 
 [安卓版与项目介绍](https://suhuan.one/yunshi/) · [历史版本](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases)
 
@@ -11,11 +11,17 @@
 
 ## 安装与升级
 
-1. 退出旧版。将下载的 ZIP 完整解压到新文件夹，保留 `_internal` 文件夹。两个版本请分开解压。
-2. 国内版运行 `云石去水印.exe`，海外版运行 `云石海外版.exe`。海外版默认跟随系统网络设置，请确保当前网络能访问目标平台。
-3. 粘贴分享文案并开始下载。国内版默认保存到 `下载\拾帧`，海外版默认保存到 `下载\云石海外版`。若目录无法写入，程序会改存到当前用户的本地应用数据目录。点击任务旁的文件夹图标即可定位。
+1. 等下载完成后退出旧版，运行对应的 `Setup` 安装包。两个版本可同时安装，分别管理下载记录。
+2. 从开始菜单或安装时新建的桌面快捷方式启动。旧版 ZIP 的快捷方式仍指向旧程序。安装完成后可删除安装包。
+3. 粘贴分享文案，点击「开始下载」。国内版默认保存到 `下载\拾帧`，海外版保存到 `下载\云石海外版`。点击任务旁的文件夹图标可定位文件。海外版默认使用系统网络设置。
 
-适用于 Windows 10 / 11 x64。已内置 FFmpeg 和 ffprobe，无需安装 Python 或配置 PATH。若电脑缺少 WebView2，请安装 [微软 WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+适用于 Windows 10 / 11 x64。内置 Python、FFmpeg 和 ffprobe，无需修改 PATH。若电脑缺少 WebView2，可安装 [微软 WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 修复与错误记录
+
+- 缺少运行组件时，退出应用，重新运行同版本安装包并选择「修复」。升级直接运行新版安装包。卸载可在 Windows 设置的「应用」中完成。修复、升级和卸载均保留已保存的视频和下载记录。
+- 应用内下载失败后，在任务列表下方展开「错误记录」，可复制或清空最近 10 条记录。记录仅保存在本机，不含链接、作品标题或文件路径。
+- 安装包尚未数字签名。遇到系统安全提示时，请核对来源和 [发布页的 SHA-256 校验值](https://github.com/suhuanlin76-wq/yunshi-video-downloader/releases/tag/v1.0.6)。如有异常请停止安装。
 
 ## 说明
 
